@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main(){
+int f,n,a[i];
+printf("Number : ");
+scanf("%d",&n);
+int f[50]={0};
+for(int i=0;i<n;i++)
+{
+f[a[i]]++;
+}
+for(int i=0;i<n;i++)
+{
+printf("%d",[i]);
+}
+for(i=0;i<n;i++){
+printf("%d",f[i]
+}

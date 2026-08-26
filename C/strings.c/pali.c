@@ -1,20 +1,24 @@
 #include<stdio.h>
 int main(){
-	char s [20],i,n,c = 0;
-	printf("Enter the string :");
-	scanf("%s",s);
-
-	for(i = 0;s[i] != '\0'; i++){
-		n++;}
-
-	 for(i = 0; i < n/2 ;i++){
-		if(s[i] == s[n-i-1])
-		c++;
+	int i,c=0,n = 0;
+	char str[15];
+	printf("Enter the string : ");
+	scanf("%s",str);
+for(i = 0;str[i] !='\0';i++){
+	n++;
 }
-if(c == n/2)
-  printf("It is palindrome !");
+	
+
+for(i = 0; i < n /2 ;i++){
+     if(str[i] ==  str [n-i-1])
+	c++;
+}
+
+if(c==n/2)
+	printf("It is palindrome !");
 
 else
-  printf("Not palindrome!");
-}
+	printf("It is not palindrome ");
 
+
+}

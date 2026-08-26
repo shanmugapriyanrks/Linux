@@ -1,0 +1,16 @@
+#include<stdio.h>
+#include<unistd.h>
+int main(){
+	pid_t pid = fork();
+if(pid==0){
+	printf("Child exist");
+	_exit(0);
+}
+else{
+printf("parent sleeping!");
+sleep20();
+wait(NULL);
+printf("Parent collected child");
+}
+reeturn 0; 
+}
