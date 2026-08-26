@@ -1,0 +1,11 @@
+# Compiled C programs
+*.o
+
+# Vim temporary files
+*.swp
+*.swo
+*.swn
+*.save
+
+# Common backup files
+*~
